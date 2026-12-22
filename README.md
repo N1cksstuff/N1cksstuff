@@ -9,7 +9,6 @@
 I love the web, Which is why I love to make things for it, talk to others about it, and why i pay so much money for my precious unifi network
 
 - 🔭 **Current Projects:**
-  - [Prism!](https://meetprism.net) - Current app in development, my lifeproject and the fresh start social media needed.
   - A lot of small things(TM)
 
 - 🌱 **Currently Learning:**
